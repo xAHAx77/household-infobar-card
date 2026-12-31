@@ -1,4 +1,4 @@
-/* Household Infobar Card 0.4.0 – erzeugt mit build.py, bitte in src/ ändern */
+/* Household Infobar Card 0.4.1 – erzeugt mit build.py, bitte in src/ ändern */
 /* Erstellt mit Unterstützung von Claude (KI-Assistent von Anthropic), Code überwiegend KI-generiert. */
 (() => {
 const I18N = {};
@@ -320,7 +320,7 @@ class HouseholdInfobarCardEditor extends HTMLElement {
 customElements.define('household-infobar-card-editor', HouseholdInfobarCardEditor);
 customElements.define('household-infobar-card', HouseholdInfobarCard);
 window.customCards = window.customCards || [];
-window.customCards.push({ type: 'household-infobar-card', name: 'Household Infobar',
+window.customCards.push({ type: 'household-infobar-card', name: 'xAHAx · HouseHolder Infobar',
   description: I18N[language({ sprache: navigator.language?.slice(0, 2) })].description });
 
 })();

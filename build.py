@@ -3,7 +3,7 @@
 import json, sys
 from pathlib import Path
 
-VERSION = "0.4.0"
+VERSION = "0.4.1"
 root = Path(__file__).parent
 read = lambda p: p.read_text(encoding="utf-8")
 
