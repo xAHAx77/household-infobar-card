@@ -211,5 +211,5 @@ class HouseholdInfobarCardEditor extends HTMLElement {
 customElements.define('household-infobar-card-editor', HouseholdInfobarCardEditor);
 customElements.define('household-infobar-card', HouseholdInfobarCard);
 window.customCards = window.customCards || [];
-window.customCards.push({ type: 'household-infobar-card', name: 'xAHAx · HouseHolder Infobar',
+window.customCards.push({ type: 'household-infobar-card', name: 'xAHAx · Household Infobar',
   description: I18N[language({ sprache: navigator.language?.slice(0, 2) })].description });
